@@ -1,0 +1,6 @@
+{
+  "name": "SVIDEO",
+  "description": "SVIDEO — Hardware-adaptive Android video player with Media3, real audio equalizer, encrypted vault, and integrity protection by SAID BOUDHIM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

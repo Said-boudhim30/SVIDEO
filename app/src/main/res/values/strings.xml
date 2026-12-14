@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SVIDEO</string>
+    <string name="widget_mini_cinema_label">SVIDEO — Mini Cinema</string>
+    <string name="widget_mini_cinema_desc">Mini cinema screen with live video preview and quick playback controls</string>
+    <string name="widget_continue_label">SVIDEO — Continue Watching</string>
+    <string name="widget_continue_desc">Dual mini preview screens to jump right back into your videos</string>
+    <string name="widget_quick_hub_label">SVIDEO — Quick Access Hub</string>
+    <string name="widget_quick_hub_desc">Material You shortcut hub with mini preview screen for Folders, Vault, Playlists, and Kids</string>
+    <string name="widget_hardware_label">SVIDEO — Hardware Lab</string>
+    <string name="widget_hardware_desc">Live device CPU, RAM, display Hz, and hardware video codec status screen</string>
+    <string name="widget_stats_label">SVIDEO — Watch Stats</string>
+    <string name="widget_stats_desc">Mini screen with total watch time, favorites, and one-tap resume</string>
+</resources>

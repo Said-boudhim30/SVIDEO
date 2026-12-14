@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material You Widget Fallback Palette (Dark) -->
+    <color name="widget_surface">#FF161B26</color>
+    <color name="widget_surface_container">#FF222A3A</color>
+    <color name="widget_accent">#FF9ECAFF</color>
+    <color name="widget_accent_container">#FF1D406B</color>
+    <color name="widget_on_accent">#FF082240</color>
+    <color name="widget_on_accent_container">#FFE1EEFF</color>
+    <color name="widget_text_primary">#FFF1F5FB</color>
+    <color name="widget_text_secondary">#FFA9B6CC</color>
+    <color name="widget_badge_bg">#FF2A3448</color>
+</resources>
